@@ -15,7 +15,7 @@
   -> The second language I learned, not as good as the first, but hey it's a start.
 
 ☕️ Java
-  -> I only have a basic understanding of Java; I tried to learn this a year ago, but never carried on with it.
+  -> I only have a basic understanding of Java; I tried to learn this back in high school, but never carried on with it.
 
 <br>
 Am I good at any of the languages above? Not at all, I'm still learning.
